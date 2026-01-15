@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+        }
+
+        body {
+            height: 100vh;
+            background-color: black;
+        }
+
+        main {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        .sempai {
+            width: 400px;
+            height: 500px;
+            margin-left: 35%;
+            margin-bottom: 130px;
+            background-image: url('img/senpayyyyyyy.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            animation: jump 0.8s infinite ease-in-out;
+            position: absolute;
+            z-index: 2;
+        }
+
+        @keyframes jump {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-60px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        .xui {
+            width: 129px;
+            height: 139px;
+            margin-left: 43%;
+            background-image: url('img/banana-Photoroom.png');
+            background-size: cover;
+            margin-top: 250px;
+            background-repeat: no-repeat;
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="sempai"></div>
+        <div class="xui"></div>
+    </main>
+</body>
+
+</html>
